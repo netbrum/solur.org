@@ -13,7 +13,7 @@
       <li><a href={resolve("/newsletter")}>Newsletter</a></li>
       <li><a href={resolve("/gallery")}>Gallery</a></li>
       <li>
-        <a target="_blank" href="https://bluemap.solur.org">Bluemap</a>
+        <a target="_blank" href="https://bluemap.solur.org">BlueMap</a>
       </li>
     </ul>
   </nav>
