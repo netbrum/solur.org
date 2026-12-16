@@ -15,9 +15,6 @@
       <li>
         <a target="_blank" href="https://bluemap.solur.org">Bluemap</a>
       </li>
-      <li>
-        <a target="_blank" href="https://panel.solur.org">Panel</a>
-      </li>
     </ul>
   </nav>
 </header>
