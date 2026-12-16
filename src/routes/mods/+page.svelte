@@ -17,7 +17,7 @@
       <li>
         <a target="_blank" class="text-yellow-500" href="https://modrinth.com/mod/P7dR8mSH"
           >Fabric API</a
-        > [0.161.0+26.2] by FabricMC
+        > [0.169.4+26.3] by FabricMC
       </li>
       <li>
         <a target="_blank" class="text-yellow-500" href="https://modrinth.com/mod/9dzLWnmZ"
@@ -27,21 +27,21 @@
       <li>
         <a target="_blank" class="text-yellow-500" href="https://modrinth.com/mod/BITzwT7B"
           >ClickVillagers</a
-        > [1.6.7+26.2-fabric] by Clickism
+        > [1.6.7+26.3-fabric] by Clickism
       </li>
       <li>
         <a target="_blank" class="text-yellow-500" href="https://modrinth.com/mod/YOs4tZea"
           >Joy of Painting</a
-        > [26.2-1.0.0] by xerca
+        > [26.3-1.0.0] by xerca
       </li>
       <li>
         <a target="_blank" class="text-yellow-500" href="https://modrinth.com/mod/LOpKHB2A"
           >Waystones</a
-        > [26.2.0.12] by BlayTheNinth
+        > [26.3.0.4] by BlayTheNinth
       </li>
       <li>
         <a target="_blank" href="https://modrinth.com/mod/9eGKb6K1">Simple Voice Chat</a>
-        [2.6.24+26.2] by Max Henkel
+        [2.6.28+26.3] by Max Henkel
         <ul>
           <li>
             <a target="_blank" class="text-cyan-500" href="https://modrinth.com/mod/qsSP2ZZ0">
@@ -52,18 +52,18 @@
         </ul>
       </li>
       <li>
-        <a target="_blank" href="https://modrinth.com/mod/uCdwusMi">Distant Horizons</a> [3.3.2] by James
+        <a target="_blank" href="https://modrinth.com/mod/uCdwusMi">Distant Horizons</a> [3.4.1] by James
         Seibel, Leonardo Amato, Cola, coolGi, Ran, Leetom, pshsh
       </li>
       <li>
-        <a target="_blank" href="https://modrinth.com/mod/vETxChiy">Headpat a Friend!</a> [1.0.7+26.2]
+        <a target="_blank" href="https://modrinth.com/mod/vETxChiy">Headpat a Friend!</a> [1.0.8+26.3]
         by enjarai
       </li>
       <li>
-        <a target="_blank" href="https://modrinth.com/mod/nvQzSEkH">Jade</a> [26.2.11+fabric] by Snownee
+        <a target="_blank" href="https://modrinth.com/mod/nvQzSEkH">Jade</a> [26.3.5+fabric] by Snownee
       </li>
       <li>
-        <a target="_blank" href="https://modrinth.com/mod/u6dRKJwZ">Just Enough Items</a> [30.38.0.230]
+        <a target="_blank" href="https://modrinth.com/mod/u6dRKJwZ">Just Enough Items</a> [31.25.0.136]
         by mezz
       </li>
       <li>
