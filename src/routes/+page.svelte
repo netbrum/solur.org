@@ -104,7 +104,7 @@
               <span class="font-semibold">
                 {minecraft.players.online}
               </span>
-              players online
+              {minecraft.players.online === 1 ? "player" : "players"} online
             </p>
             {#if minecraft.players.list}
               <div class="grid grid-cols-5 gap-2">
