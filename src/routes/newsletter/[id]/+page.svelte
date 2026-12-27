@@ -1,12 +1,11 @@
 <script lang="ts">
-  import { firstMarkdownImage } from "$lib/utils.js";
+  import BackLink from "$lib/components/back-link.svelte";
+  import ContentWrapper from "$lib/components/content-wrapper.svelte";
   import SvelteMarkdown from "@humanspeak/svelte-markdown";
 
   let { data } = $props();
 
   let news = $derived(data.news);
-
-  let firstImage = $derived(firstMarkdownImage(data.news.content));
 </script>
 
 <svelte:head>
@@ -17,23 +16,21 @@
   <meta property="og:description" content={news.preview} />
   <meta property="og:url" content={`https://solur.org/newsletter/${news.id}`} />
   <meta property="article:published_time" content={new Date(news.published_at).toISOString()} />
-  {#if firstImage}
-    <meta property="og:image" content={`https://solur.org${firstImage.src}`} />
-    <meta property="og:image:alt" content={firstImage.alt} />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta name="twitter:card" content="summary_large_image" />
-  {/if}
 </svelte:head>
 
-<div class="mx-auto my-24 prose w-full max-w-4xl px-4 prose-invert">
-  <h1>{news.title}</h1>
-  <SvelteMarkdown source={news.content} />
-  <span class="text-sm"
-    >{new Date(news.published_at).toLocaleDateString(undefined, {
-      year: "numeric",
-      month: "long",
-      day: "numeric"
-    })}</span
-  >
-</div>
+<main class="px-4 pb-16">
+  <ContentWrapper variant="top" class="mx-auto prose max-w-5xl prose-invert">
+    <header>
+      <BackLink />
+      <h1>{news.title}</h1>
+    </header>
+    <SvelteMarkdown source={news.content} />
+    <span class="text-sm"
+      >{new Date(news.published_at).toLocaleDateString(undefined, {
+        year: "numeric",
+        month: "long",
+        day: "numeric"
+      })}</span
+    >
+  </ContentWrapper>
+</main>

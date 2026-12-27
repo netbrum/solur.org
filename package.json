@@ -36,9 +36,10 @@
     "vite": "^8.0.16"
   },
   "dependencies": {
-    "@fontsource-variable/newsreader": "^5.3.0",
     "@fontsource-variable/outfit": "^5.3.0",
+    "@fontsource/silkscreen": "6.0.0",
     "@humanspeak/svelte-markdown": "^1.8.7",
+    "@lucide/svelte": "^1.96.0",
     "@sveltejs/adapter-node": "^5.5.7",
     "@types/better-sqlite3": "^9.6.0",
     "better-sqlite3": "^13.0.3"

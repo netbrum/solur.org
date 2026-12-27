@@ -1,6 +1,6 @@
 import { MINECRAFT_HOST } from "$lib/consts";
 import { db } from "$lib/server/database";
-import type { Minecraft, NewsPreview } from "$lib/types";
+import type { GalleryImage, Minecraft, NewsPreview } from "$lib/types";
 
 export async function load(event) {
   const minecraft: Promise<Minecraft> = fetch(`https://api.mcsrvstat.us/3/${MINECRAFT_HOST}`).then(
@@ -13,11 +13,16 @@ export async function load(event) {
     )
     .all() as NewsPreview[];
 
+  const images = db
+    .prepare("SELECT id, path, description, taken_at FROM gallery ORDER BY taken_at DESC LIMIT 2;")
+    .all() as GalleryImage[];
+
   const wonderland = event.cookies.get("wonderland");
 
   return {
     minecraft,
     news,
+    images,
     wonderland: wonderland === "true"
   };
 }

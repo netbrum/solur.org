@@ -35,7 +35,7 @@ export type News = {
   published_at: string;
 };
 
-export type Screenshot = {
+export type GalleryImage = {
   id: string;
   path: string;
   description?: string;

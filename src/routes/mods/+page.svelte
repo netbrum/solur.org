@@ -1,17 +1,23 @@
+<script>
+  import ContentWrapper from "$lib/components/content-wrapper.svelte";
+  import BackLink from "$lib/components/back-link.svelte";
+</script>
+
 <svelte:head>
   <title>Mods</title>
 </svelte:head>
 
-<section class="grow px-4 py-16">
-  <div class="mx-auto prose w-full max-w-4xl prose-invert">
-    <header class="text-center">
-      <h2 class="my-0!">All mods</h2>
-      <small>
-        Mods marked with <span class="text-yellow-500">yellow</span> are required,
-        <span class="text-white">white</span>
-        are optional, and <span class="text-cyan-500">cyan</span> are server side only, so you don't need
-        to install them yourself
-      </small>
+<main class="px-4 pb-16">
+  <ContentWrapper variant="top" class="mx-auto prose max-w-4xl prose-invert">
+    <header>
+      <BackLink />
+      <h1 class="mb-2">All mods</h1>
+      <p>
+        Mods marked with <span class="font-bold text-yellow-500">yellow</span> are required,
+        <span class="font-bold text-white">white</span>
+        are optional, and <span class="font-bold text-cyan-500">cyan</span> are server side only, so you
+        don't need to install them yourself
+      </p>
     </header>
     <ul>
       <li>
@@ -91,5 +97,5 @@
         </a> by sakura-ryoko
       </li>
     </ul>
-  </div>
-</section>
+  </ContentWrapper>
+</main>

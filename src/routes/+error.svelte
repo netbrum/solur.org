@@ -1,17 +1,20 @@
 <script lang="ts">
   import { page } from "$app/state";
   import spin from "$lib/assets/chibi-netbrum-1024-spin.gif";
+  import ContentWrapper from "$lib/components/content-wrapper.svelte";
+  import HomeLink from "$lib/components/home-link.svelte";
 </script>
 
-<section class="mx-auto my-auto prose p-4 text-center prose-invert">
+<ContentWrapper class="mx-auto my-auto prose text-center prose-invert">
   <img
     src={spin}
     alt="Chibi character spinning"
-    class="chaotic-image fixed top-1/2 left-1/2 mx-auto size-48"
+    class="chaotic-image pointer-events-none fixed top-1/2 left-1/2 mx-auto size-48 select-none"
   />
   <h2>Oh no! An error seems to occurred!</h2>
   <p>{page.error?.message ?? "Unknown error"}</p>
-</section>
+  <HomeLink />
+</ContentWrapper>
 
 <style>
   .chaotic-image {
