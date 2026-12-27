@@ -1,6 +1,8 @@
 <script lang="ts">
   import { resolve } from "$app/paths";
   import banner from "$lib/assets/banner.avif";
+  import wave from "$lib/assets/chibi-netbrum-1024-wave.gif";
+  import vine from "$lib/assets/vine.png";
   import logo from "$lib/assets/logo_full.svg";
   import ContentWrapper from "$lib/components/content-wrapper.svelte";
   import CopyField from "$lib/components/copy-field.svelte";
@@ -46,6 +48,18 @@
     alt="Solur SMP logo"
     class="absolute top-1/2 left-1/2 z-100 size-64 -translate-1/2 xl:size-82 2xl:size-96"
   />
+  <img
+    src={wave}
+    alt="Chibi character waving"
+    class="absolute bottom-0 left-0 z-100 size-32 translate-y-1/3 md:size-64"
+  />
+  <div class="hidden xl:block">
+    <img src={vine} alt="Vine" class="absolute top-full left-13 z-50" />
+    <img src={vine} alt="Vine" class="absolute top-[calc(100%+128px)] left-13 z-50" />
+    <img src={vine} alt="Vine" class="absolute top-[calc(100%+256px)] left-13 z-50" />
+    <img src={vine} alt="Vine" class="absolute top-[calc(100%+384px)] left-13 z-50" />
+    <img src={vine} alt="Vine" class="absolute top-[calc(100%+512px)] left-13 z-50" />
+  </div>
 </div>
 
 <main class="px-4 pb-16">

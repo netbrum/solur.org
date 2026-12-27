@@ -12,7 +12,7 @@
   <link rel="icon" href={favicon} />
 </svelte:head>
 
-<div class="flex min-h-screen flex-col" style="background: url({background});">
+<div class="flex min-h-screen flex-col overflow-hidden" style="background: url({background});">
   {@render children()}
 </div>
 

@@ -9,7 +9,7 @@
   <img
     src={spin}
     alt="Chibi character spinning"
-    class="chaotic-image pointer-events-none fixed top-1/2 left-1/2 mx-auto size-48 select-none"
+    class="chaotic-image pointer-events-none fixed top-1/2 left-1/2 mx-auto size-48 select-none z-100"
   />
   <h2>Oh no! An error seems to occurred!</h2>
   <p>{page.error?.message ?? "Unknown error"}</p>
