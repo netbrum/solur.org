@@ -99,7 +99,9 @@
         {/each}
       </div>
     </section>
-    <section class="prose-xl grid grid-cols-1 place-items-center items-start gap-16 md:grid-cols-2">
+    <section
+      class="prose-xl grid grid-cols-1 items-start gap-16 md:grid-cols-2 md:place-items-center"
+    >
       <div class="flex h-full flex-col">
         {#await data.minecraft}
           <h3 class="my-0!">Minecraft</h3>
