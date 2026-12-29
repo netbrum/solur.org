@@ -12,12 +12,14 @@
     <header>
       <BackLink />
       <h1 class="mb-2">All mods</h1>
-      <p>
-        Mods marked with <span class="font-bold text-yellow-500">yellow</span> are required,
-        <span class="font-bold text-white">white</span>
-        are optional, and <span class="font-bold text-cyan-500">cyan</span> are server side only, so you
-        don't need to install them yourself
-      </p>
+      <div>
+        Mods marked with <h5 class="inline text-yellow-500">yellow</h5>
+        are required,
+        <h5 class="inline text-white">white</h5>
+        are optional, and
+        <h5 class="inline text-cyan-500">cyan</h5>
+        are server side only, so you don't need to install them yourself
+      </div>
     </header>
     <ul>
       <li>
